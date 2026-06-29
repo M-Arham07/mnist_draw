@@ -1,0 +1,8 @@
+.vscode
+__pycache__
+data
+mnist_model
+runs
+mnist_model.pth
+written_6.jpg
+written_7.jpg
